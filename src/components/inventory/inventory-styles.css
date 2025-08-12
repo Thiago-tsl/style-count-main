@@ -1,0 +1,18 @@
+/* Inventory badges and helper classes */
+@tailwind components;
+
+@layer components {
+  .badge-category {
+    @apply inline-flex items-center gap-1.5 rounded-md px-2 py-0.5 text-xs font-medium shadow-sm;
+    background-color: hsl(var(--category-color, var(--accent)));
+    color: hsl(var(--primary-foreground));
+    transition: var(--transition-smooth);
+  }
+  .badge-category .category-dot {
+    @apply inline-block h-2 w-2 rounded-full;
+    background-color: hsl(var(--primary-foreground) / 0.9);
+  }
+  .category-camiseta { --category-color: var(--cat-camiseta); }
+  .category-calca { --category-color: var(--cat-calca); }
+  .category-vestido { --category-color: var(--cat-vestido); }
+}

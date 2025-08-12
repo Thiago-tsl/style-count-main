@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Gerenciador de Estoque de Roupas",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "description": "Controle simples de estoque de roupas com fotos, tamanhos e categorias.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL"
+  }
+}
